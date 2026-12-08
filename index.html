@@ -25,7 +25,6 @@
     <meta name="twitter:title" content="TradeDragon — Your Sourcing Partner in China">
     <meta name="twitter:description" content="One-stop procurement, quality inspection & shipping to Kazakhstan, Russia & Europe.">
     <meta name="twitter:image" content="https://9399dragon.com/images/logo.png">
-    <!-- Yandex / 俄语搜索优化（如需验证请填入真实校验码） -->
     <meta name="yandex-verification" content="">
     <link rel="icon" type="image/png" href="images/favicon.png" sizes="32x32">
     <link rel="apple-touch-icon" href="images/apple-icon.png" sizes="180x180">
@@ -36,47 +35,84 @@
 </head>
 <body>
 
+<!-- ==================== TOP UTILITY BAR ==================== -->
+<div class="topbar">
+    <div class="container topbar-inner">
+        <div class="topbar-left">
+            <span><i class="fas fa-location-dot"></i> Yiwu, Zhejiang, China</span>
+            <span class="topbar-sep"></span>
+            <span><i class="fas fa-clock"></i> Mon–Sat 09:00–18:00 (GMT+8)</span>
+        </div>
+        <div class="topbar-right">
+            <a href="tel:+8615990731636"><i class="fas fa-phone"></i> +86 159 9073 1636</a>
+            <a href="mailto:401562890@qq.com"><i class="fas fa-envelope"></i> 401562890@qq.com</a>
+        </div>
+    </div>
+</div>
+
 <!-- ==================== NAVIGATION ==================== -->
 <nav class="navbar">
     <div class="container nav-container">
-        <a href="#home" class="logo"><img src="images/logo.png" alt="TradeDragon 野莓国际" style="height: 48px; vertical-align: middle; margin-right: 8px;">TradeDragon<span class="logo-dot">.</span></a>
+        <a href="#home" class="logo">
+            <img src="images/logo.png" alt="TradeDragon 野莓国际" class="logo-img">
+            <span class="logo-text">TradeDragon<span class="logo-dot">.</span></span>
+        </a>
         <div class="nav-links" id="navLinks">
-            <a href="#home" data-i18n="nav.home">首页</a>
             <a href="#about" data-i18n="nav.about">关于我们</a>
-            <a href="#gallery" data-i18n="nav.gallery">公司实景</a>
             <a href="#products" data-i18n="nav.products">服务范围</a>
             <a href="#categories" data-i18n="nav.categories">采购品类</a>
             <a href="#workflow" data-i18n="nav.workflow">服务流程</a>
-            <a href="#advantages" data-i18n="nav.advantages">核心优势</a>
             <a href="#cases" data-i18n="nav.cases">成功案例</a>
-            <a href="#testimonials" data-i18n="nav.testimonials">客户评价</a>
+            <a href="#gallery" data-i18n="nav.gallery">公司实景</a>
             <a href="#faq" data-i18n="nav.faq">常见问题</a>
-            <a href="#faq" class="nav-cta" style="display:none;"></a>
         </div>
         <div class="nav-actions">
             <button class="lang-toggle" id="langToggle" onclick="toggleLang()">EN</button>
-            <button class="menu-toggle" id="menuToggle" onclick="toggleMenu()" aria-label="菜单">☰</button>
+            <a href="#contact" class="btn btn-dark btn-nav" data-i18n="hero.inquiry">获取报价</a>
+            <button class="menu-toggle" id="menuToggle" onclick="toggleMenu()" aria-label="菜单"><i class="fas fa-bars"></i></button>
         </div>
     </div>
 </nav>
 
 <!-- ==================== HERO ==================== -->
 <section class="hero" id="home">
-    <div class="hero-overlay"></div>
-    <div class="hero-dragon"></div>
-    <div class="hero-pattern"></div>
-    <div class="container hero-content">
-        <h1 class="hero-title" data-i18n="hero.title">野莓国际 · TradeDragon<br>Your Sourcing Partner</h1>
-        <p class="hero-subtitle" data-i18n="hero.subtitle">商务接待 · 一站式采购 · 跨境物流 · 全球交付</p>
-        <p class="hero-desc" data-i18n="hero.desc">深耕进出口贸易多年，整合稳定供应链与成熟跨境物流体系，为全球客户提供全链条贸易服务</p>
-        <div class="hero-btns">
-            <a href="#contact" class="btn btn-primary" data-i18n="hero.inquiry">获取报价</a>
-            <a href="#products" class="btn btn-outline" data-i18n="hero.products">了解服务</a>
+    <div class="container hero-grid">
+        <div class="hero-copy">
+            <p class="eyebrow">Global Sourcing · Trade · Logistics</p>
+            <h1 class="hero-title" data-i18n="hero.title">野莓国际 · TradeDragon<br>Your Sourcing Partner</h1>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">商务接待 · 一站式采购 · 跨境物流 · 全球交付</p>
+            <p class="hero-desc" data-i18n="hero.desc">深耕进出口贸易多年，整合稳定供应链与成熟跨境物流体系，为全球客户提供全链条贸易服务</p>
+            <div class="hero-btns">
+                <a href="#contact" class="btn btn-copper" data-i18n="hero.inquiry">获取报价</a>
+                <a href="#products" class="btn btn-ghost" data-i18n="hero.products">了解服务</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item"><span class="stat-num">10+</span><span data-i18n="hero.years">年行业经验</span></div>
+                <div class="stat-item"><span class="stat-num">5</span><span data-i18n="hero.countries">市场覆盖</span></div>
+                <div class="stat-item"><span class="stat-num">100+</span><span data-i18n="hero.clients">合作客户</span></div>
+            </div>
         </div>
-        <div class="hero-stats">
-            <div class="stat-item"><span class="stat-num">10+</span><span data-i18n="hero.years">年行业经验</span></div>
-            <div class="stat-item"><span class="stat-num" data-i18n="hero.eurasia">欧亚</span><span data-i18n="hero.countries">市场覆盖</span></div>
-            <div class="stat-item"><span class="stat-num">100+</span><span data-i18n="hero.clients">合作客户</span></div>
+        <div class="hero-visual">
+            <div class="hero-media">
+                <img src="images/about-hq.jpg" alt="TradeDragon Yiwu headquarters" loading="eager">
+            </div>
+            <div class="hero-media-sm">
+                <img src="images/shipping.jpg" alt="Yiwu International Trade City" loading="lazy">
+            </div>
+            <div class="hero-card">
+                <span class="hero-card-num">95</span>
+                <span class="hero-card-label">Retail stores delivered<br>across Kazakhstan</span>
+            </div>
+        </div>
+    </div>
+    <div class="hero-markets">
+        <div class="container hero-markets-inner">
+            <span class="markets-label">Markets served</span>
+            <span class="market-item">Kazakhstan</span>
+            <span class="market-item">Russia</span>
+            <span class="market-item">Uzbekistan</span>
+            <span class="market-item">Europe</span>
+            <span class="market-item">China</span>
         </div>
     </div>
 </section>
@@ -84,102 +120,111 @@
 <!-- ==================== ABOUT ==================== -->
 <section class="section about" id="about">
     <div class="container">
-        <div class="section-header">
-            <h2 data-i18n="about.title">关于我们</h2>
-            <div class="divider"></div>
-            <p data-i18n="about.subtitle">了解野莓国际 — 值得信赖的中国采购与物流合作伙伴</p>
+        <div class="section-head">
+            <span class="section-index">01</span>
+            <div>
+                <p class="eyebrow">Company Profile</p>
+                <h2 data-i18n="about.title">关于我们</h2>
+                <p class="section-sub" data-i18n="about.subtitle">了解野莓国际 — 值得信赖的中国采购与物流合作伙伴</p>
+            </div>
         </div>
         <div class="about-content">
+            <div class="about-image">
+                <img src="images/about-hq.jpg" alt="TradeDragon 中国义乌总部" loading="lazy">
+                <p class="about-caption" data-i18n="about.img.caption">中国义乌总部</p>
+            </div>
             <div class="about-text">
                 <h3 data-i18n="about.h3">品质为先 · 诚信共赢</h3>
                 <p data-i18n="about.p1">野莓国际贸易有限公司（TradeDragon），深耕进出口贸易行业多年，主营采购与物流服务，市场覆盖欧亚多国。公司总部位于世界小商品之都——浙江义乌，依托义乌得天独厚的供应链资源与全球物流枢纽优势，为海内外客户提供一站式采购、定制、报关清关、货运交付全链条服务。</p>
                 <p data-i18n="about.p2">我们整合了稳定的工厂供应链与成熟的跨境物流体系，产品涵盖日用百货、五金工具、家居用品、电子配件、纺织服装等多个品类。通过严格的质量把控与高效的物流调度，确保每一批货物按时、按质、按量交付到客户手中。</p>
                 <p data-i18n="about.p3">我们坚守品质为先、诚信共赢的经营理念，以稳定供货、合理价位、高效售后，持续为全球合作伙伴创造价值，竭诚欢迎全球客商洽谈合作、共谋发展！</p>
-                <div class="about-features">
-                    <div class="about-feature"><i class="fas fa-check-circle"></i> <span data-i18n="about.f1">整合稳定工厂供应链资源</span></div>
-                    <div class="about-feature"><i class="fas fa-check-circle"></i> <span data-i18n="about.f2">成熟跨境物流体系</span></div>
-                    <div class="about-feature"><i class="fas fa-check-circle"></i> <span data-i18n="about.f3">专业报关清关一站式服务</span></div>
-                    <div class="about-feature"><i class="fas fa-check-circle"></i> <span data-i18n="about.f4">FOB / CIF / DDP 多种贸易条款可选</span></div>
+                <ul class="about-features">
+                    <li class="about-feature"><i class="fas fa-check"></i> <span data-i18n="about.f1">整合稳定工厂供应链资源</span></li>
+                    <li class="about-feature"><i class="fas fa-check"></i> <span data-i18n="about.f2">成熟跨境物流体系</span></li>
+                    <li class="about-feature"><i class="fas fa-check"></i> <span data-i18n="about.f3">专业报关清关一站式服务</span></li>
+                    <li class="about-feature"><i class="fas fa-check"></i> <span data-i18n="about.f4">FOB / CIF / DDP 多种贸易条款可选</span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== SERVICES ==================== -->
+<section class="section services" id="products">
+    <div class="container">
+        <div class="section-head">
+            <span class="section-index">02</span>
+            <div>
+                <p class="eyebrow">Our Services</p>
+                <h2 data-i18n="products.title">服务范围</h2>
+                <p class="section-sub" data-i18n="products.subtitle">全链条贸易服务，让跨境采购省心无忧</p>
+            </div>
+        </div>
+        <div class="services-grid">
+            <article class="service-item">
+                <span class="service-num">01</span>
+                <div class="service-body">
+                    <h3 data-i18n="products.p1.title">采购代理</h3>
+                    <p data-i18n="products.p1.desc">根据客户需求精准匹配优质供应商，涵盖日用百货、五金工具、家居用品、电子配件、纺织服装等多品类，提供样品寄送与品质初验</p>
                 </div>
-            </div>
-            <div class="about-image">
-                <img src="images/about-hq.jpg" alt="TradeDragon 中国义乌总部" loading="lazy">
-                <p class="about-caption" data-i18n="about.img.caption">中国义乌总部</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ==================== GALLERY ==================== -->
-<section class="section gallery" id="gallery">
-    <div class="container">
-        <div class="section-header">
-            <h2 data-i18n="gallery.title">公司实景</h2>
-            <div class="divider"></div>
-            <p data-i18n="gallery.subtitle">走进 TradeDragon，实力所见即所得</p>
-        </div>
-        <div class="gallery-grid">
-            <div class="gallery-item"><img src="images/gallery-1.jpg" alt="工厂洽谈" loading="lazy"><p data-i18n="gallery.item1">工厂洽谈</p></div>
-            <div class="gallery-item"><img src="images/gallery-2.jpg" alt="工厂验货" loading="lazy"><p data-i18n="gallery.item2">工厂验货</p></div>
-            <div class="gallery-item"><img src="images/team-event.jpg" alt="中欧团队合影" loading="lazy"><p data-i18n="gallery.item3">中欧团队</p></div>
-            <div class="gallery-item"><img src="images/about-2.jpg" alt="行业展会现场" loading="lazy"><p data-i18n="gallery.item4">行业展会</p></div>
-            <div class="gallery-item"><img src="images/factory-talk.jpg" alt="义乌市场采购洽谈" loading="lazy"><p data-i18n="gallery.item5">市场采购</p></div>
-            <div class="gallery-item"><img src="images/workshop.jpg" alt="义乌国际商贸城" loading="lazy"><p data-i18n="gallery.item6">义乌商贸城</p></div>
-            <div class="gallery-item"><img src="images/shipping.jpg" alt="义乌商贸城六区货品" loading="lazy"><p data-i18n="gallery.item7">义乌商贸城六区</p></div>
-            <div class="gallery-item"><img src="images/client-reception.jpg" alt="接待海外客户" loading="lazy"><p data-i18n="gallery.item8">接待客户</p></div>
-        </div>
-    </div>
-</section>
-
-<!-- ==================== PRODUCTS / SERVICES ==================== -->
-<section class="section products" id="products">
-    <div class="container">
-        <div class="section-header">
-            <h2 data-i18n="products.title">服务范围</h2>
-            <div class="divider"></div>
-            <p data-i18n="products.subtitle">全链条贸易服务，让跨境采购省心无忧</p>
-        </div>
-        <div class="products-grid">
-            <div class="product-card">
-                <div class="product-icon"><i class="fas fa-shopping-cart"></i></div>
-                <h3 data-i18n="products.p1.title">采购代理</h3>
-                <p data-i18n="products.p1.desc">根据客户需求精准匹配优质供应商，涵盖日用百货、五金工具、家居用品、电子配件、纺织服装等多品类，提供样品寄送与品质初验</p>
-            </div>
-            <div class="product-card">
-                <div class="product-icon"><i class="fas fa-ship"></i></div>
-                <h3 data-i18n="products.p2.title">跨境物流</h3>
-                <p data-i18n="products.p2.desc">海运、空运、铁路、快递多模式运输方案，覆盖欧亚主要贸易线路，实时物流跟踪，确保货物安全准时到达</p>
-            </div>
-            <div class="product-card">
-                <div class="product-icon"><i class="fas fa-file-contract"></i></div>
-                <h3 data-i18n="products.p3.title">商务接待</h3>
-                <p data-i18n="products.p3.desc">专业商务接待团队，为客户提供翻译陪同、市场考察、工厂验厂、商务洽谈等全方位接待服务</p>
-            </div>
-            <div class="product-card">
-                <div class="product-icon"><i class="fas fa-cogs"></i></div>
-                <h3 data-i18n="products.p4.title">OEM/ODM定制</h3>
-                <p data-i18n="products.p4.desc">依托义乌丰富的工厂资源，提供产品定制、包装设计、品牌代工等增值服务，满足客户个性化采购需求</p>
-            </div>
-            <div class="product-card">
-                <div class="product-icon"><i class="fas fa-calculator"></i></div>
-                <h3 data-i18n="products.p5.title">报价议价</h3>
-                <p data-i18n="products.p5.desc">根据客户采购清单精准核算成本，提供有竞争力的报价方案，协助客户与工厂进行价格谈判，争取最优采购价格</p>
-            </div>
-            <div class="product-card">
-                <div class="product-icon"><i class="fas fa-file-signature"></i></div>
-                <h3 data-i18n="products.p6.title">订单签订</h3>
-                <p data-i18n="products.p6.desc">协助客户完成采购合同签订，明确产品规格、数量、价格、交期、付款方式等条款，保障双方权益，规避贸易风险</p>
-            </div>
-            <div class="product-card">
-                <div class="product-icon"><i class="fas fa-tasks"></i></div>
-                <h3 data-i18n="products.p7.title">生产跟进</h3>
-                <p data-i18n="products.p7.desc">从原材料采购到成品出库全程跟进生产进度，定期向客户汇报生产状态，及时协调解决生产中的问题，确保按时交付</p>
-            </div>
-            <div class="product-card">
-                <div class="product-icon"><i class="fas fa-check-double"></i></div>
-                <h3 data-i18n="products.p8.title">品控验货</h3>
-                <p data-i18n="products.p8.desc">专业的品质控制团队，在生产过程中及出货前进行多轮验货，严格把控产品质量，确保产品符合客户要求的标准</p>
-            </div>
+                <i class="fas fa-arrow-right service-arrow"></i>
+            </article>
+            <article class="service-item">
+                <span class="service-num">02</span>
+                <div class="service-body">
+                    <h3 data-i18n="products.p2.title">跨境物流</h3>
+                    <p data-i18n="products.p2.desc">海运、空运、铁路、快递多模式运输方案，覆盖欧亚主要贸易线路，实时物流跟踪，确保货物安全准时到达</p>
+                </div>
+                <i class="fas fa-arrow-right service-arrow"></i>
+            </article>
+            <article class="service-item">
+                <span class="service-num">03</span>
+                <div class="service-body">
+                    <h3 data-i18n="products.p3.title">商务接待</h3>
+                    <p data-i18n="products.p3.desc">专业商务接待团队，为客户提供翻译陪同、市场考察、工厂验厂、商务洽谈等全方位接待服务</p>
+                </div>
+                <i class="fas fa-arrow-right service-arrow"></i>
+            </article>
+            <article class="service-item">
+                <span class="service-num">04</span>
+                <div class="service-body">
+                    <h3 data-i18n="products.p4.title">OEM/ODM定制</h3>
+                    <p data-i18n="products.p4.desc">依托义乌丰富的工厂资源，提供产品定制、包装设计、品牌代工等增值服务，满足客户个性化采购需求</p>
+                </div>
+                <i class="fas fa-arrow-right service-arrow"></i>
+            </article>
+            <article class="service-item">
+                <span class="service-num">05</span>
+                <div class="service-body">
+                    <h3 data-i18n="products.p5.title">报价议价</h3>
+                    <p data-i18n="products.p5.desc">根据客户采购清单精准核算成本，提供有竞争力的报价方案，协助客户与工厂进行价格谈判，争取最优采购价格</p>
+                </div>
+                <i class="fas fa-arrow-right service-arrow"></i>
+            </article>
+            <article class="service-item">
+                <span class="service-num">06</span>
+                <div class="service-body">
+                    <h3 data-i18n="products.p6.title">订单签订</h3>
+                    <p data-i18n="products.p6.desc">协助客户完成采购合同签订，明确产品规格、数量、价格、交期、付款方式等条款，保障双方权益，规避贸易风险</p>
+                </div>
+                <i class="fas fa-arrow-right service-arrow"></i>
+            </article>
+            <article class="service-item">
+                <span class="service-num">07</span>
+                <div class="service-body">
+                    <h3 data-i18n="products.p7.title">生产跟进</h3>
+                    <p data-i18n="products.p7.desc">从原材料采购到成品出库全程跟进生产进度，定期向客户汇报生产状态，及时协调解决生产中的问题，确保按时交付</p>
+                </div>
+                <i class="fas fa-arrow-right service-arrow"></i>
+            </article>
+            <article class="service-item">
+                <span class="service-num">08</span>
+                <div class="service-body">
+                    <h3 data-i18n="products.p8.title">品控验货</h3>
+                    <p data-i18n="products.p8.desc">专业的品质控制团队，在生产过程中及出货前进行多轮验货，严格把控产品质量，确保产品符合客户要求的标准</p>
+                </div>
+                <i class="fas fa-arrow-right service-arrow"></i>
+            </article>
         </div>
     </div>
 </section>
@@ -187,39 +232,42 @@
 <!-- ==================== CATEGORIES ==================== -->
 <section class="section categories" id="categories">
     <div class="container">
-        <div class="section-header">
-            <h2 data-i18n="cat.title">采购品类</h2>
-            <div class="divider"></div>
-            <p data-i18n="cat.subtitle">覆盖多个热门品类，满足您的一站式采购需求</p>
+        <div class="section-head">
+            <span class="section-index">03</span>
+            <div>
+                <p class="eyebrow">Product Categories</p>
+                <h2 data-i18n="cat.title">采购品类</h2>
+                <p class="section-sub" data-i18n="cat.subtitle">覆盖多个热门品类，满足您的一站式采购需求</p>
+            </div>
         </div>
         <div class="cat-grid">
             <div class="cat-card">
-                <div class="cat-icon"><i class="fas fa-home"></i></div>
+                <i class="fas fa-house cat-icon"></i>
                 <h4 data-i18n="cat.c1">日用百货</h4>
                 <p data-i18n="cat.c1d">家居日用品、厨房用品、清洁用品</p>
             </div>
             <div class="cat-card">
-                <div class="cat-icon"><i class="fas fa-tools"></i></div>
+                <i class="fas fa-screwdriver-wrench cat-icon"></i>
                 <h4 data-i18n="cat.c2">五金工具</h4>
                 <p data-i18n="cat.c2d">手动工具、电动工具、建筑五金</p>
             </div>
             <div class="cat-card">
-                <div class="cat-icon"><i class="fas fa-couch"></i></div>
+                <i class="fas fa-couch cat-icon"></i>
                 <h4 data-i18n="cat.c3">家居用品</h4>
                 <p data-i18n="cat.c3d">家具、家纺、装饰品、收纳用品</p>
             </div>
             <div class="cat-card">
-                <div class="cat-icon"><i class="fas fa-plug"></i></div>
+                <i class="fas fa-plug cat-icon"></i>
                 <h4 data-i18n="cat.c4">电子配件</h4>
                 <p data-i18n="cat.c4d">手机配件、充电器、耳机、小家电</p>
             </div>
             <div class="cat-card">
-                <div class="cat-icon"><i class="fas fa-tshirt"></i></div>
+                <i class="fas fa-shirt cat-icon"></i>
                 <h4 data-i18n="cat.c5">纺织服装</h4>
                 <p data-i18n="cat.c5d">服装、鞋帽、箱包、面料辅料</p>
             </div>
             <div class="cat-card">
-                <div class="cat-icon"><i class="fas fa-gift"></i></div>
+                <i class="fas fa-gift cat-icon"></i>
                 <h4 data-i18n="cat.c6">玩具礼品</h4>
                 <p data-i18n="cat.c6d">益智玩具、节日礼品、派对用品</p>
             </div>
@@ -230,44 +278,42 @@
 <!-- ==================== WORKFLOW ==================== -->
 <section class="section workflow" id="workflow">
     <div class="container">
-        <div class="section-header">
-            <h2 data-i18n="wf.title">服务流程</h2>
-            <div class="divider"></div>
-            <p data-i18n="wf.subtitle">六大步骤，快速高效完成采购交付</p>
+        <div class="section-head">
+            <span class="section-index">04</span>
+            <div>
+                <p class="eyebrow">How We Work</p>
+                <h2 data-i18n="wf.title">服务流程</h2>
+                <p class="section-sub" data-i18n="wf.subtitle">六大步骤，快速高效完成采购交付</p>
+            </div>
         </div>
         <div class="workflow-steps">
             <div class="workflow-step">
-                <div class="workflow-num">1</div>
+                <div class="workflow-num">01</div>
                 <h4 data-i18n="wf.s1">需求提交</h4>
                 <p data-i18n="wf.s1d">提交采购清单与要求</p>
-                <div class="workflow-arrow"><i class="fas fa-chevron-right"></i></div>
             </div>
             <div class="workflow-step">
-                <div class="workflow-num">2</div>
+                <div class="workflow-num">02</div>
                 <h4 data-i18n="wf.s2">报价确认</h4>
                 <p data-i18n="wf.s2d">精准核算，提供报价方案</p>
-                <div class="workflow-arrow"><i class="fas fa-chevron-right"></i></div>
             </div>
             <div class="workflow-step">
-                <div class="workflow-num">3</div>
+                <div class="workflow-num">03</div>
                 <h4 data-i18n="wf.s3">样品确认</h4>
                 <p data-i18n="wf.s3d">样品寄送，品质初验</p>
-                <div class="workflow-arrow"><i class="fas fa-chevron-right"></i></div>
             </div>
             <div class="workflow-step">
-                <div class="workflow-num">4</div>
+                <div class="workflow-num">04</div>
                 <h4 data-i18n="wf.s4">生产跟单</h4>
                 <p data-i18n="wf.s4d">全程跟进生产进度</p>
-                <div class="workflow-arrow"><i class="fas fa-chevron-right"></i></div>
             </div>
             <div class="workflow-step">
-                <div class="workflow-num">5</div>
+                <div class="workflow-num">05</div>
                 <h4 data-i18n="wf.s5">品质验货</h4>
                 <p data-i18n="wf.s5d">多轮验货，严格把控</p>
-                <div class="workflow-arrow"><i class="fas fa-chevron-right"></i></div>
             </div>
             <div class="workflow-step">
-                <div class="workflow-num">6</div>
+                <div class="workflow-num">06</div>
                 <h4 data-i18n="wf.s6">物流交付</h4>
                 <p data-i18n="wf.s6d">报关出货，准时送达</p>
             </div>
@@ -278,29 +324,32 @@
 <!-- ==================== ADVANTAGES ==================== -->
 <section class="section advantages" id="advantages">
     <div class="container">
-        <div class="section-header">
-            <h2 data-i18n="adv.title">为什么选择我们</h2>
-            <div class="divider"></div>
-            <p data-i18n="adv.subtitle">四大核心优势，让合作更放心</p>
+        <div class="section-head light">
+            <span class="section-index">05</span>
+            <div>
+                <p class="eyebrow">Why TradeDragon</p>
+                <h2 data-i18n="adv.title">为什么选择我们</h2>
+                <p class="section-sub" data-i18n="adv.subtitle">四大核心优势，让合作更放心</p>
+            </div>
         </div>
         <div class="adv-grid">
             <div class="adv-card">
-                <div class="adv-num">01</div>
+                <span class="adv-num">01</span>
                 <h3 data-i18n="adv.a1.title">源头直采</h3>
                 <p data-i18n="adv.a1.desc">立足义乌国际商贸城，拥有广泛的工厂与供应商网络，跳过中间环节，确保价格优势与货源稳定，为客户提供最具竞争力的采购方案</p>
             </div>
             <div class="adv-card">
-                <div class="adv-num">02</div>
+                <span class="adv-num">02</span>
                 <h3 data-i18n="adv.a2.title">品质把控</h3>
                 <p data-i18n="adv.a2.desc">从供应商筛选到出货检验，全程品质管控。可配合第三方验货机构，确保每批货物符合客户的质量要求与认证标准</p>
             </div>
             <div class="adv-card">
-                <div class="adv-num">03</div>
+                <span class="adv-num">03</span>
                 <h3 data-i18n="adv.a3.title">物流高效</h3>
                 <p data-i18n="adv.a3.desc">整合优质船公司、航空公司和跨境物流渠道，提供最优运输方案。货物实时追踪，信息透明，准时交付率行业领先</p>
             </div>
             <div class="adv-card">
-                <div class="adv-num">04</div>
+                <span class="adv-num">04</span>
                 <h3 data-i18n="adv.a4.title">全程服务</h3>
                 <p data-i18n="adv.a4.desc">从询盘、采购、跟单、验货、报关到物流交付，专人全程对接。7x24小时响应，让跨境贸易更简单、更安心</p>
             </div>
@@ -308,23 +357,31 @@
     </div>
 </section>
 
-<!-- ==================== SUCCESS CASES ==================== -->
+<!-- ==================== CASES ==================== -->
 <section class="section cases" id="cases">
     <div class="container">
-        <div class="section-header">
-            <h2 data-i18n="cases.title">成功案例</h2>
-            <div class="divider"></div>
-            <p data-i18n="cases.subtitle">助力全球客户成功，用实力说话</p>
+        <div class="section-head">
+            <span class="section-index">06</span>
+            <div>
+                <p class="eyebrow">Case Studies</p>
+                <h2 data-i18n="cases.title">成功案例</h2>
+                <p class="section-sub" data-i18n="cases.subtitle">助力全球客户成功，用实力说话</p>
+            </div>
         </div>
         <div class="case-story">
-            <div class="case-story-badge" data-i18n="cases.featured">重点案例</div>
-            <h3 data-i18n="cases.story.title">哈萨克斯坦连锁加盟项目</h3>
-            <p data-i18n="cases.story.desc1">我司成功为哈萨克斯坦客户对接了中国知名连锁加盟品牌总部。从品牌考察、商务谈判、供应链搭建到门店运营培训，全程提供一站式跨境服务支持。</p>
-            <p data-i18n="cases.story.desc2">截至目前，该品牌已在哈萨克斯坦全国范围内成功开设 <strong>95家门店</strong>，覆盖阿拉木图、努尔苏丹、奇姆肯特等主要城市，成为当地最具影响力的中国连锁加盟品牌之一。</p>
-            <div class="case-stats">
-                <div class="case-stat"><span class="case-stat-num">95</span><span data-i18n="cases.stores">家门店</span></div>
-                <div class="case-stat"><span class="case-stat-num">8+</span><span data-i18n="cases.cities">个城市覆盖</span></div>
-                <div class="case-stat"><span class="case-stat-num">300+</span><span data-i18n="cases.jobs">个就业岗位</span></div>
+            <div class="case-story-main">
+                <span class="case-story-badge" data-i18n="cases.featured">重点案例</span>
+                <h3 data-i18n="cases.story.title">哈萨克斯坦连锁加盟项目</h3>
+                <p data-i18n="cases.story.desc1">我司成功为哈萨克斯坦客户对接了中国知名连锁加盟品牌总部。从品牌考察、商务谈判、供应链搭建到门店运营培训，全程提供一站式跨境服务支持。</p>
+                <p data-i18n="cases.story.desc2">截至目前，该品牌已在哈萨克斯坦全国范围内成功开设 <strong>95家门店</strong>，覆盖阿拉木图、努尔苏丹、奇姆肯特等主要城市，成为当地最具影响力的中国连锁加盟品牌之一。</p>
+                <div class="case-stats">
+                    <div class="case-stat"><span class="case-stat-num">95</span><span data-i18n="cases.stores">家门店</span></div>
+                    <div class="case-stat"><span class="case-stat-num">8+</span><span data-i18n="cases.cities">个城市覆盖</span></div>
+                    <div class="case-stat"><span class="case-stat-num">300+</span><span data-i18n="cases.jobs">个就业岗位</span></div>
+                </div>
+            </div>
+            <div class="case-story-media">
+                <img src="images/case-2.jpg" alt="Almaty flagship store" loading="lazy">
             </div>
         </div>
         <div class="cases-gallery">
@@ -341,7 +398,31 @@
         </div>
         <div class="cases-cta">
             <p data-i18n="cases.cta">想了解我们如何助力您的品牌开拓海外市场？</p>
-            <a href="#contact" class="btn btn-primary" data-i18n="cases.cta.btn">立即咨询</a>
+            <a href="#contact" class="btn btn-copper" data-i18n="cases.cta.btn">立即咨询</a>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== GALLERY ==================== -->
+<section class="section gallery" id="gallery">
+    <div class="container">
+        <div class="section-head">
+            <span class="section-index">07</span>
+            <div>
+                <p class="eyebrow">Inside Our Operation</p>
+                <h2 data-i18n="gallery.title">公司实景</h2>
+                <p class="section-sub" data-i18n="gallery.subtitle">走进 TradeDragon，实力所见即所得</p>
+            </div>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="images/gallery-1.jpg" alt="工厂洽谈" loading="lazy"><p data-i18n="gallery.item1">工厂洽谈</p></div>
+            <div class="gallery-item"><img src="images/gallery-2.jpg" alt="工厂验货" loading="lazy"><p data-i18n="gallery.item2">工厂验货</p></div>
+            <div class="gallery-item"><img src="images/team-event.jpg" alt="中欧团队合影" loading="lazy"><p data-i18n="gallery.item3">中欧团队</p></div>
+            <div class="gallery-item"><img src="images/about-2.jpg" alt="行业展会现场" loading="lazy"><p data-i18n="gallery.item4">行业展会</p></div>
+            <div class="gallery-item"><img src="images/factory-talk.jpg" alt="义乌市场采购洽谈" loading="lazy"><p data-i18n="gallery.item5">市场采购</p></div>
+            <div class="gallery-item"><img src="images/workshop.jpg" alt="义乌国际商贸城" loading="lazy"><p data-i18n="gallery.item6">义乌商贸城</p></div>
+            <div class="gallery-item"><img src="images/shipping.jpg" alt="义乌商贸城六区货品" loading="lazy"><p data-i18n="gallery.item7">义乌商贸城六区</p></div>
+            <div class="gallery-item"><img src="images/client-reception.jpg" alt="接待海外客户" loading="lazy"><p data-i18n="gallery.item8">接待客户</p></div>
         </div>
     </div>
 </section>
@@ -349,13 +430,17 @@
 <!-- ==================== TESTIMONIALS ==================== -->
 <section class="section testimonials" id="testimonials">
     <div class="container">
-        <div class="section-header">
-            <h2 data-i18n="test.title">客户评价</h2>
-            <div class="divider"></div>
-            <p data-i18n="test.subtitle">来自全球合作伙伴的声音</p>
+        <div class="section-head">
+            <span class="section-index">08</span>
+            <div>
+                <p class="eyebrow">Client Voices</p>
+                <h2 data-i18n="test.title">客户评价</h2>
+                <p class="section-sub" data-i18n="test.subtitle">来自全球合作伙伴的声音</p>
+            </div>
         </div>
         <div class="testimonial-grid">
             <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
                 <div class="testimonial-text" data-i18n="test.t1">和TradeDragon合作两年了，他们的验货流程非常严格，发到阿拉木图的货物从没出过质量问题。强烈推荐！</div>
                 <div class="testimonial-author">
                     <div class="testimonial-avatar">阿</div>
@@ -366,6 +451,7 @@
                 </div>
             </div>
             <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
                 <div class="testimonial-text" data-i18n="test.t2">从义乌采购到莫斯科的物流链条很复杂，但TradeDragon的团队把每个环节都安排得很周到，省了我大量精力。</div>
                 <div class="testimonial-author">
                     <div class="testimonial-avatar">伊</div>
@@ -376,6 +462,7 @@
                 </div>
             </div>
             <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
                 <div class="testimonial-text" data-i18n="test.t3">我们在哈萨克斯坦的95家门店能顺利落地，离不开TradeDragon从品牌对接到供应链搭建的全流程支持。</div>
                 <div class="testimonial-author">
                     <div class="testimonial-avatar">努</div>
@@ -389,29 +476,27 @@
     </div>
 </section>
 
-<!-- ==================== CERTIFICATIONS ==================== -->
+<!-- ==================== CREDENTIALS ==================== -->
 <section class="section cert" id="cert">
-    <div class="container">
-        <div class="section-header">
+    <div class="container cert-inner">
+        <div class="cert-copy">
+            <p class="eyebrow">Credentials</p>
             <h2 data-i18n="cert.title">我们的优势</h2>
-            <div class="divider"></div>
-            <p data-i18n="cert.subtitle">专业团队，诚信经营，值得信赖</p>
+            <p class="section-sub" data-i18n="cert.subtitle">专业团队，诚信经营，值得信赖</p>
+            <p class="cert-cta-text" data-i18n="cert.cta">欢迎全球客商洽谈合作，共谋发展！</p>
+            <a href="#contact" class="btn btn-dark" data-i18n="cert.btn">立即咨询</a>
         </div>
         <div class="cert-grid">
-            <div class="cert-item"><i class="fas fa-globe-asia"></i><span data-i18n="cert.c1">义乌源头优势</span></div>
+            <div class="cert-item"><i class="fas fa-earth-asia"></i><span data-i18n="cert.c1">义乌源头优势</span></div>
             <div class="cert-item"><i class="fas fa-handshake"></i><span data-i18n="cert.c2">诚信经营</span></div>
-            <div class="cert-item"><i class="fas fa-truck"></i><span data-i18n="cert.c3">物流网络</span></div>
+            <div class="cert-item"><i class="fas fa-truck-fast"></i><span data-i18n="cert.c3">物流网络</span></div>
             <div class="cert-item"><i class="fas fa-users"></i><span data-i18n="cert.c4">专业团队</span></div>
-            <div class="cert-item"><i class="fas fa-shield-alt"></i><span data-i18n="cert.c5">品质保障</span></div>
+            <div class="cert-item"><i class="fas fa-shield-halved"></i><span data-i18n="cert.c5">品质保障</span></div>
             <div class="cert-item"><i class="fas fa-clock"></i><span data-i18n="cert.c6">高效响应</span></div>
-            <div class="cert-item cert-license-item" onclick="window.open('images/license.jpg', '_blank')" style="cursor:pointer;">
-                <img src="images/license.jpg" alt="TradeDragon 营业执照" loading="lazy" style="height:40px; vertical-align:middle; border-radius:4px;">
+            <div class="cert-item cert-license-item" onclick="window.open('images/license.jpg', '_blank')">
+                <img src="images/license.jpg" alt="TradeDragon 营业执照" loading="lazy">
                 <span data-i18n="cert.c7">营业执照</span>
             </div>
-        </div>
-        <div class="cert-cta">
-            <p data-i18n="cert.cta">欢迎全球客商洽谈合作，共谋发展！</p>
-            <a href="#contact" class="btn btn-primary" data-i18n="cert.btn">立即咨询</a>
         </div>
     </div>
 </section>
@@ -419,39 +504,42 @@
 <!-- ==================== FAQ ==================== -->
 <section class="section faq" id="faq">
     <div class="container">
-        <div class="section-header">
-            <h2 data-i18n="faq.title">常见问题</h2>
-            <div class="divider"></div>
-            <p data-i18n="faq.subtitle">关于采购合作的常见疑问解答</p>
-        </div>
-        <div class="faq-list">
-            <div class="faq-item">
-                <div class="faq-question" onclick="toggleFaq(this)"><span data-i18n="faq.q1">你们的服务覆盖哪些品类？</span><i class="fas fa-chevron-down"></i></div>
-                <div class="faq-answer"><p data-i18n="faq.a1">我们覆盖日用百货、五金工具、家居用品、电子配件、纺织服装、玩具礼品等多个品类。无论您需要什么产品，我们都可以在义乌及周边找到优质供应商。</p></div>
+        <div class="faq-layout">
+            <div class="faq-head">
+                <span class="section-index">09</span>
+                <p class="eyebrow">FAQ</p>
+                <h2 data-i18n="faq.title">常见问题</h2>
+                <p class="section-sub" data-i18n="faq.subtitle">关于采购合作的常见疑问解答</p>
             </div>
-            <div class="faq-item">
-                <div class="faq-question" onclick="toggleFaq(this)"><span data-i18n="faq.q2">最小起订量（MOQ）有要求吗？</span><i class="fas fa-chevron-down"></i></div>
-                <div class="faq-answer"><p data-i18n="faq.a2">不同品类和供应商MOQ不同。日用百货类通常MOQ较低，可混批采购；部分工厂定制产品需达到一定量。我们为您争取最灵活的采购方案。</p></div>
-            </div>
-            <div class="faq-item">
-                <div class="faq-question" onclick="toggleFaq(this)"><span data-i18n="faq.q3">发往哈萨克斯坦/俄罗斯需要多久？</span><i class="fas fa-chevron-down"></i></div>
-                <div class="faq-answer"><p data-i18n="faq.a3">海运至阿拉木图约15-20天，至莫斯科约20-25天；铁路运输约12-18天；空运3-7天。具体时效取决于货物类型和运输方案。</p></div>
-            </div>
-            <div class="faq-item">
-                <div class="faq-question" onclick="toggleFaq(this)"><span data-i18n="faq.q4">付款方式是怎样的？</span><i class="fas fa-chevron-down"></i></div>
-                <div class="faq-answer"><p data-i18n="faq.a4">支持T/T电汇、L/C信用证、西联汇款等。首次合作通常预付30%-50%，尾款见提单副本付清。长期合作客户可协商更灵活的付款条件。</p></div>
-            </div>
-            <div class="faq-item">
-                <div class="faq-question" onclick="toggleFaq(this)"><span data-i18n="faq.q5">你们提供样品服务吗？</span><i class="fas fa-chevron-down"></i></div>
-                <div class="faq-answer"><p data-i18n="faq.a5">是的，我们提供样品寄送服务。样品费与运费由客户承担，大货订单确认后可从货款中扣除。紧急样品可安排快递直达。</p></div>
-            </div>
-            <div class="faq-item">
-                <div class="faq-question" onclick="toggleFaq(this)"><span data-i18n="faq.q6">产品质量如何保证？</span><i class="fas fa-chevron-down"></i></div>
-                <div class="faq-answer"><p data-i18n="faq.a6">我们实行三阶段品质管控：①供应商资质审核；②生产过程巡检（关键工序拍照/视频确认）；③出货前抽检/全检。也可配合第三方验货机构。</p></div>
-            </div>
-            <div class="faq-item">
-                <div class="faq-question" onclick="toggleFaq(this)"><span data-i18n="faq.q7">货物丢失或损坏怎么办？</span><i class="fas fa-chevron-down"></i></div>
-                <div class="faq-answer"><p data-i18n="faq.a7">我们选择信誉良好的物流合作伙伴并为货物投保。如发生货损，我们会协助您向物流方/保险公司索赔，同时优先安排补发方案以减少损失。</p></div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)"><span data-i18n="faq.q1">你们的服务覆盖哪些品类？</span><i class="fas fa-plus"></i></div>
+                    <div class="faq-answer"><p data-i18n="faq.a1">我们覆盖日用百货、五金工具、家居用品、电子配件、纺织服装、玩具礼品等多个品类。无论您需要什么产品，我们都可以在义乌及周边找到优质供应商。</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)"><span data-i18n="faq.q2">最小起订量（MOQ）有要求吗？</span><i class="fas fa-plus"></i></div>
+                    <div class="faq-answer"><p data-i18n="faq.a2">不同品类和供应商MOQ不同。日用百货类通常MOQ较低，可混批采购；部分工厂定制产品需达到一定量。我们为您争取最灵活的采购方案。</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)"><span data-i18n="faq.q3">发往哈萨克斯坦/俄罗斯需要多久？</span><i class="fas fa-plus"></i></div>
+                    <div class="faq-answer"><p data-i18n="faq.a3">海运至阿拉木图约15-20天，至莫斯科约20-25天；铁路运输约12-18天；空运3-7天。具体时效取决于货物类型和运输方案。</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)"><span data-i18n="faq.q4">付款方式是怎样的？</span><i class="fas fa-plus"></i></div>
+                    <div class="faq-answer"><p data-i18n="faq.a4">支持T/T电汇、L/C信用证、西联汇款等。首次合作通常预付30%-50%，尾款见提单副本付清。长期合作客户可协商更灵活的付款条件。</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)"><span data-i18n="faq.q5">你们提供样品服务吗？</span><i class="fas fa-plus"></i></div>
+                    <div class="faq-answer"><p data-i18n="faq.a5">是的，我们提供样品寄送服务。样品费与运费由客户承担，大货订单确认后可从货款中扣除。紧急样品可安排快递直达。</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)"><span data-i18n="faq.q6">产品质量如何保证？</span><i class="fas fa-plus"></i></div>
+                    <div class="faq-answer"><p data-i18n="faq.a6">我们实行三阶段品质管控：①供应商资质审核；②生产过程巡检（关键工序拍照/视频确认）；③出货前抽检/全检。也可配合第三方验货机构。</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)"><span data-i18n="faq.q7">货物丢失或损坏怎么办？</span><i class="fas fa-plus"></i></div>
+                    <div class="faq-answer"><p data-i18n="faq.a7">我们选择信誉良好的物流合作伙伴并为货物投保。如发生货损，我们会协助您向物流方/保险公司索赔，同时优先安排补发方案以减少损失。</p></div>
+                </div>
             </div>
         </div>
     </div>
@@ -460,21 +548,66 @@
 <!-- ==================== CONTACT ==================== -->
 <section class="section contact" id="contact">
     <div class="container">
-        <div class="section-header">
-            <h2 data-i18n="contact.title">联系我们</h2>
-            <div class="divider"></div>
-            <p data-i18n="contact.subtitle">立即咨询，获取专属采购方案</p>
+        <div class="section-head light">
+            <span class="section-index">10</span>
+            <div>
+                <p class="eyebrow">Get in Touch</p>
+                <h2 data-i18n="contact.title">联系我们</h2>
+                <p class="section-sub" data-i18n="contact.subtitle">立即咨询，获取专属采购方案</p>
+            </div>
         </div>
         <div class="contact-wrapper">
+            <div class="contact-info">
+                <h3 data-i18n="contact.info.title">联系方式</h3>
+                <div class="contact-item">
+                    <i class="fas fa-location-dot"></i>
+                    <div>
+                        <h4>Address</h4>
+                        <p data-i18n="contact.info.address">浙江省义乌市福田街道涌金大道B9</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Phone / WhatsApp</h4>
+                        <p><a href="tel:+8615990731636">+86 159 9073 1636</a></p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p><a href="mailto:401562890@qq.com">401562890@qq.com</a></p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-telegram"></i>
+                    <div>
+                        <h4>Telegram</h4>
+                        <p><a href="https://t.me/sky_tradedragon" target="_blank" rel="noopener">@sky_tradedragon</a></p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-weixin"></i>
+                    <div>
+                        <h4>WeChat</h4>
+                        <p>sky_9399</p>
+                    </div>
+                </div>
+            </div>
             <div class="contact-form">
                 <form id="contactForm" action="https://formsubmit.co/401562890@qq.com" method="POST">
                     <input type="hidden" name="_subject" value="9399dragon.com 新询盘 - 网站联系表单">
                     <input type="hidden" name="_captcha" value="false">
                     <input type="hidden" name="_template" value="table">
-                    <input type="text" name="name" data-i18n="contact.form.name" placeholder="您的姓名" required>
-                    <input type="email" name="email" data-i18n="contact.form.email" placeholder="邮箱地址" required>
-                    <input type="tel" name="phone" data-i18n="contact.form.phone" placeholder="手机号码" required>
-                    <input type="text" name="company" data-i18n="contact.form.company" placeholder="公司名称">
+                    <div class="form-row">
+                        <input type="text" name="name" data-i18n="contact.form.name" placeholder="您的姓名" required>
+                        <input type="email" name="email" data-i18n="contact.form.email" placeholder="邮箱地址" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="tel" name="phone" data-i18n="contact.form.phone" placeholder="手机号码" required>
+                        <input type="text" name="company" data-i18n="contact.form.company" placeholder="公司名称">
+                    </div>
                     <select name="country" required>
                         <option value="" data-i18n="contact.form.country_pl">请选择国家</option>
                         <option value="Kazakhstan" data-i18n="contact.form.country_kz">哈萨克斯坦</option>
@@ -484,46 +617,8 @@
                         <option value="Other" data-i18n="contact.form.country_other">其他</option>
                     </select>
                     <textarea name="message" rows="5" data-i18n="contact.form.message" placeholder="采购需求描述" required></textarea>
-                    <button type="submit" class="btn btn-primary btn-block" data-i18n="contact.form.submit">发送咨询</button>
+                    <button type="submit" class="btn btn-copper btn-block" data-i18n="contact.form.submit">发送咨询</button>
                 </form>
-            </div>
-            <div class="contact-info">
-                <h3 data-i18n="contact.info.title">联系方式</h3>
-                <div class="contact-item">
-                    <i class="fas fa-map-marker-alt"></i>
-                    <div>
-                        <h4>地址</h4>
-                        <p data-i18n="contact.info.address">浙江省义乌市福田街道涌金大道B9</p>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <i class="fas fa-phone-alt"></i>
-                    <div>
-                        <h4>电话 / WhatsApp</h4>
-                        <p><a href="tel:+8615990731636">+86 159 9073 1636</a></p>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <i class="fas fa-envelope"></i>
-                    <div>
-                        <h4>邮箱</h4>
-                        <p><a href="mailto:401562890@qq.com">401562890@qq.com</a></p>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <i class="fab fa-telegram"></i>
-                    <div>
-                        <h4>Telegram</h4>
-                        <p><a href="https://t.me/sky_tradedragon" target="_blank">@sky_tradedragon</a></p>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <i class="fab fa-weixin"></i>
-                    <div>
-                        <h4>微信</h4>
-                        <p>sky_9399</p>
-                    </div>
-                </div>
             </div>
         </div>
     </div>
@@ -537,8 +632,8 @@
                 <div class="logo">TradeDragon<span class="logo-dot">.</span></div>
                 <p data-i18n="footer.desc">野莓国际贸易有限公司 — 您在中国义乌值得信赖的采购与物流合作伙伴。扎根义乌，服务全球。</p>
                 <div class="footer-social">
-                    <a href="https://wa.me/8615990731636" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-                    <a href="https://t.me/sky_tradedragon" target="_blank" title="Telegram"><i class="fab fa-telegram-plane"></i></a>
+                    <a href="https://wa.me/8615990731636" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://t.me/sky_tradedragon" target="_blank" rel="noopener" title="Telegram"><i class="fab fa-telegram-plane"></i></a>
                     <a href="mailto:401562890@qq.com" title="Email"><i class="fas fa-envelope"></i></a>
                 </div>
             </div>
@@ -570,34 +665,34 @@
         </div>
         <div class="footer-bottom">
             <p>&copy; 2026 野莓国际贸易有限公司. <span data-i18n="footer.rights">版权所有</span>. | <a href="privacy-policy.html" data-i18n="footer.privacy">隐私政策</a></p>
-            <p><i class="fas fa-heart"></i> Made with care</p>
+            <p>TradeDragon · Yiwu, China</p>
         </div>
     </div>
 </footer>
 
 <!-- ==================== WECHAT MODAL ==================== -->
-<div class="wechat-modal" id="wechatModal" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);z-index:9999;align-items:center;justify-content:center;" onclick="this.style.display='none'">
-    <div style="background:white;padding:30px;border-radius:16px;max-width:320px;text-align:center;" onclick="event.stopPropagation()">
-        <img src="images/wechat-qr.jpg" alt="扫码添加微信" style="width:100%;max-width:280px;border-radius:8px;">
-        <p style="margin-top:15px;color:#333;font-size:14px;">扫码添加微信</p>
-        <p style="color:#999;font-size:12px;">点击任意位置关闭</p>
+<div class="wechat-modal" id="wechatModal" onclick="this.classList.remove('show'); this.style.display='none';">
+    <div class="wechat-modal-card" onclick="event.stopPropagation()">
+        <img src="images/wechat-qr.jpg" alt="扫码添加微信">
+        <p>扫码添加微信</p>
+        <p class="muted">点击任意位置关闭</p>
     </div>
 </div>
 
-<!-- Floating WhatsApp Chat Button -->
-<a href="https://wa.me/8615990731636" target="_blank" class="float-whatsapp" title="实时咨询" onclick="this.querySelector('.badge').style.display='none'">
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/8615990731636" target="_blank" rel="noopener" class="float-whatsapp" title="实时咨询" onclick="this.querySelector('.badge').style.display='none'">
     <i class="fab fa-whatsapp"></i>
-    <span class="badge">💬</span>
+    <span class="badge">1</span>
 </a>
 <div class="float-whatsapp-tip" id="whatsappTip" data-i18n="whatsapp.tip">需要帮助？点击这里实时咨询 👋</div>
+
 <script>
-    // WhatsApp tip auto-hide
     setTimeout(() => {
         const tip = document.getElementById('whatsappTip');
         if (tip) { setTimeout(() => { tip.style.display = 'none'; }, 6000); }
     }, 1000);
     document.querySelector('.float-whatsapp')?.addEventListener('click', () => {
-        document.getElementById('whatsappTip').style.display = 'none';
+        const t = document.getElementById('whatsappTip'); if (t) t.style.display = 'none';
     });
 </script>
 
