@@ -157,14 +157,14 @@ ul { list-style: none; }
 .logo {
     display: inline-flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
     font-size: 22px;
     font-weight: 800;
     letter-spacing: -0.03em;
     color: var(--ink);
     flex-shrink: 0;
 }
-.logo-img { height: 38px; width: auto; }
+.logo-img { height: 34px; width: auto; border-radius: 7px; }
 .logo-dot { color: var(--copper); }
 .nav-links { display: flex; align-items: center; gap: 26px; }
 .nav-links a {
